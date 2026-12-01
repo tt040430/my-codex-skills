@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# VS Code
+.vscode/
+
+# Downloaded artifacts
+*.doc
+*.docx
+*.pdf
+*.ofd
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Meta tooling (not part of the skill)
+.claude/skills/skill-creator/
+
+# Eval workspace output (sibling directory, kept out of repo)
+cn-law-hub-workspace/
+
+# Eval results (not part of the skill)
+evals/
+
+# R / editor history
+.Rhistory
+
+# Crawler output (generated data, not source code)
+*_output/
+
+# Local documentation (not for distribution)
+缓存模式更新.md
